@@ -1,2 +1,8 @@
-FROM alpine:3.23
-RUN apk add --update fish netcat-openbsd bind-tools mtr iputils-ping
+FROM ubuntu:24.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -yq \
+    netcat-traditional \
+    fish \
+    dnsutils \
+    iputils-ping \
+    mtr-tiny
