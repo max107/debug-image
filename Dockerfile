@@ -1,7 +1,2 @@
-FROM ubuntu:24.04
-RUN apt-get update && apt-get install -yq \
-    netcat-traditional \
-    fish \
-    dnsutils \
-    iputils-ping \
-    mtr-tiny
+FROM alpine:3.23
+RUN apk add --update fish netcat-openbsd bind-tools mtr iputils-ping
